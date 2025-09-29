@@ -1,0 +1,6 @@
+rules:
+  - id: java-crossorigin-wildcard
+    languages: [java]
+    message: "không dùng @CrossOrigin(\"*\") trên production "
+    severity: WARNING
+    pattern: '@CrossOrigin("*")'
